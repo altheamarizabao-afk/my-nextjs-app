@@ -6,7 +6,7 @@ export default function Contact() {
     const router = useRouter();
 
   return (
-  <div className="flex flex-1 justify-center items-center bg-amber-50">
+  <div className="flex flex-1 justify-center items-center bg-blue-200">
 
   <div className="bg-blue-400 border-white py-4 px-6 rounded-lg shadow border">
   <p className="font-bold text-2xl text-center text-white">Contact</p>
