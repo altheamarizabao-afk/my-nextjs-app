@@ -11,7 +11,7 @@ export default function About() {
     <div className="bg-blue-400 border-b-blue-950 py-4 px-6 rounded-lg shadow border">
     <p className="font-bold text-2xl text-center text-white">About</p>
 
-    <img className="w-64 rounded-full shadow-lg" src = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAvZstiQ4SeiOe6c73AQ1MWiyBGnK4SaELu5M1mvqc7Q&s=10"></img>
+    <img className="w-64 rounded-full shadow-lg" src = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGGmfUHDF5m2mHeUaSejAzrtDy6RioR24TQwr1JfcAYmTzQGf8v8XmPlI&s=10"></img>
 
 <button onClick={() => router.back()} className="bg-blue-500 hover:bg-blue-700 py-2 px-4 rounded-4xl shadow">
     Back to Home
